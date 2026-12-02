@@ -1,0 +1,43 @@
+{
+ "items": [
+  {
+   "id": 266,
+   "date": "2026-11-30",
+   "dateType": "reported",
+   "stage": "launch",
+   "developer": "BOLD Developer",
+   "project": "The Collective",
+   "emirate": "Dubai",
+   "community": "Dubai South",
+   "unitType": "Apartment",
+   "unitBasis": "inferred",
+   "priceFrom": null,
+   "title": "BOLD Developer launches The Collective in Dubai South",
+   "summary": "94 fully furnished one- and two-bedroom residences, about 89,000 sq ft of gross floor area, per a sponsored (partner content) article. Price, payment plan and handover not stated.",
+   "source": "Khaleej Times",
+   "url": "https://www.khaleejtimes.com/business/property/introducing-the-collective-bold-developer-begins-a-new-chapter-in-dubai-south"
+  },
+  {
+   "id": 265,
+   "date": "2026-11-30",
+   "dateType": "reported",
+   "stage": "launch",
+   "developer": "Wynn Resorts",
+   "project": "Wynn Al Marjan Island – Marina & Ocean Estates",
+   "emirate": "Ras Al Khaimah",
+   "community": "Al Marjan Island",
+   "unitType": "Villa",
+   "unitBasis": "inferred",
+   "priceFrom": null,
+   "title": "Wynn releases 20 waterfront estates at Al Marjan Island",
+   "summary": "20 private waterfront estates with three and five bedrooms, about 630–750 sq m each, with private pools and 24-hour butler service, within the Enclave resort. Resort targets a mid-September 2027 opening; prices not stated.",
+   "units": 20,
+   "sizeMinSqft": 6781,
+   "sizeMaxSqft": 8073,
+   "estSqft": 149000,
+   "specSource": "https://gulfnews.com/business/tourism/wynn-al-marjan-island-unveils-20-luxury-waterfront-villas-with-24-hour-butlers-private-pools-1.500766268",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/business/tourism/wynn-al-marjan-island-unveils-20-luxury-waterfront-villas-with-24-hour-butlers-private-pools-1.500766268"
+  }
+ ]
+}
