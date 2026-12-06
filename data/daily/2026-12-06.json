@@ -1,0 +1,21 @@
+{
+ "items": [
+  {
+   "id": 267,
+   "date": "2026-12-01",
+   "dateType": "reported",
+   "stage": "existing",
+   "developer": "Iman",
+   "project": "Element by Iman",
+   "emirate": "Dubai",
+   "community": "Dubai Science Park",
+   "unitType": "Apartment",
+   "unitBasis": "stated",
+   "priceFrom": 684000,
+   "title": "Element by Iman sells out its 158 apartments",
+   "summary": "All 158 apartments were reported sold within an hour of bookings opening. Residential units start at AED 684,000; sales of the four retail units are not reported.",
+   "source": "The Arabian Post",
+   "url": "https://thearabianpost.com/iman-launches-residential-and-retail-project-in-dubai/"
+  }
+ ]
+}
