@@ -1,0 +1,43 @@
+{
+ "items": [
+  {
+   "id": 269,
+   "date": "2026-02-10",
+   "dateType": "reported",
+   "stage": "launch",
+   "developer": "Aldar",
+   "project": "Baccarat Residences Saadiyat",
+   "emirate": "Abu Dhabi",
+   "community": "Saadiyat Cultural District",
+   "unitType": "Mixed",
+   "unitBasis": "stated",
+   "priceFrom": null,
+   "title": "Aldar unveils Baccarat Residences on Saadiyat",
+   "summary": "A 77-home project in two buildings with two- and three-bedroom residences, four-bedroom sky villas and two penthouses. Pricing has not been finalised.",
+   "source": "Khaleej Times",
+   "url": "https://www.khaleejtimes.com/business/property/abu-dhabi-new-baccarat-residences-saadiyat-announcement"
+  },
+  {
+   "id": 270,
+   "date": "2026-03-16",
+   "dateType": "reported",
+   "stage": "launch",
+   "developer": "Zoya",
+   "project": "Nuvé by Zoya",
+   "emirate": "Dubai",
+   "community": "Dubai Land Residence Complex",
+   "unitType": "Apartment",
+   "unitBasis": "stated",
+   "priceFrom": 695000,
+   "title": "Zoya launches Nuvé in Dubai Land Residence Complex",
+   "summary": "A 232-unit fully furnished development of studios, one- and two-bedroom apartments with a 50/50 payment plan (monthly instalments from 1%) and Q2 2028 handover.",
+   "source": "Gulf Today",
+   "url": "https://www.gulftoday.ae/business/2026/03/16/nuve-by-zoya-valued-at-dhs2-million-launches-in-dubai-land-residence-complex",
+   "units": 232,
+   "sizeMinSqft": 414,
+   "sizeMaxSqft": 1177,
+   "specSource": "https://www.gulftoday.ae/business/2026/03/16/nuve-by-zoya-valued-at-dhs2-million-launches-in-dubai-land-residence-complex",
+   "estSqft": 185000
+  }
+ ]
+}
