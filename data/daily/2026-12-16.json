@@ -1,0 +1,38 @@
+{
+ "items": [
+  {
+   "id": 272,
+   "date": "2026-11-27",
+   "dateType": "reported",
+   "stage": "launch",
+   "developer": "Imtiaz",
+   "project": "Chavelle",
+   "emirate": "Dubai",
+   "community": "Meydan",
+   "unitType": "Apartment",
+   "unitBasis": "inferred",
+   "priceFrom": null,
+   "title": "Imtiaz unveils Chavelle in Meydan",
+   "summary": "Imtiaz has unveiled Chavelle, a new residential address in Meydan, Dubai, with a launch event held in late November. The announcement does not state unit count, pricing, payment plan or handover.",
+   "source": "Alnair",
+   "url": "https://alnair.ae/en/new-projects/imtiaz-unveils-chavelle-a-distinctive-new-address-in-meydan"
+  },
+  {
+   "id": 273,
+   "date": "2026-12-15",
+   "dateType": "reported",
+   "stage": "launch",
+   "developer": "Nakheel",
+   "project": "Palm Springs – Phase 2 (Aliso townhouses)",
+   "emirate": "Dubai",
+   "community": "Palm Jebel Ali",
+   "unitType": "Townhouse",
+   "unitBasis": "stated",
+   "priceFrom": null,
+   "title": "Nakheel unveils Palm Springs Phase 2 with Aliso townhouses",
+   "summary": "Nakheel has released the second phase of Palm Springs on the mainland beside Palm Jebel Ali, offering three- and four-bedroom Aliso townhouses. Unit count, pricing, payment plan and handover are not stated.",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/business/property/palm-springs-phase-2-nakheel-unveils-aliso-townhouses-1.500784602"
+  }
+ ]
+}
