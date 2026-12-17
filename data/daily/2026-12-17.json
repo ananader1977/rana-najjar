@@ -1,0 +1,47 @@
+{
+ "items": [
+  {
+   "id": 274,
+   "date": "2026-12-15",
+   "dateType": "reported",
+   "stage": "launch",
+   "developer": "Modon",
+   "project": "Equinox Residences",
+   "emirate": "Abu Dhabi",
+   "community": "AlMarkaz ADGM",
+   "unitType": "Apartment",
+   "unitBasis": "stated",
+   "priceFrom": 3100000,
+   "title": "Modon sells out Equinox Residences at AlMarkaz ADGM",
+   "summary": "Modon's 225-apartment Equinox Residences sold out within hours of going on sale, generating about AED 1 billion. Listing data shows 1–2 bedroom apartments from AED 3.1m, with a 40/60 payment plan and Q3 2030 handover.",
+   "source": "mid-east.info",
+   "url": "https://mid-east.info/modon-announces-the-sell-out-of-equinox-residences-abu-dhabi-at-almarkaz-adgm-generating-aed-1-billion-in-sales-within-a-few-hours-of-launch/",
+   "paymentPlan": {
+    "label": "40/60",
+    "booking": null,
+    "pre": 40,
+    "handover": 60,
+    "post": 0,
+    "postMonths": null,
+    "source": "https://www.luxhabitat.ae/developments/abu-dhabi/equinox-residences/"
+   }
+  },
+  {
+   "id": 275,
+   "date": "2026-12-14",
+   "dateType": "reported",
+   "stage": "existing",
+   "developer": "SANZEN",
+   "project": "Sukoon",
+   "emirate": "Sharjah",
+   "community": "Not stated",
+   "unitType": "Mixed",
+   "unitBasis": "inferred",
+   "priceFrom": null,
+   "title": "SANZEN signs AED 1.4bn construction contract for Sukoon in Sharjah",
+   "summary": "SANZEN has appointed A&M International under a AED 1.4bn construction contract for its Sukoon residential community on a 3.3m sq ft site. Unit count, unit types, phase and handover timeline are not stated.",
+   "source": "Zawya",
+   "url": "https://www.zawya.com/en/press-release/companies-news/sanzen-announces-aed-1.4bln-construction-partnership-for-its-landmark-community-development-in-sharjah-with-am-international-2941859"
+  }
+ ]
+}
