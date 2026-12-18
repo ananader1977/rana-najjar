@@ -1,0 +1,38 @@
+{
+ "items": [
+  {
+   "id": 276,
+   "date": "2026-12-17",
+   "dateType": "reported",
+   "stage": "existing",
+   "developer": "Ohana Development",
+   "project": "ELIE SAAB Waterfront by Ohana",
+   "emirate": "Abu Dhabi",
+   "community": "Al Reem Island",
+   "unitType": "Apartment",
+   "unitBasis": "stated",
+   "priceFrom": null,
+   "title": "ELIE SAAB Waterfront tops out on Al Reem Island",
+   "summary": "The 35-floor tower of 174 units has topped out and the project is over 61% complete, with handover on track for Q4 2027.",
+   "source": "ZAWYA (press release)",
+   "url": "https://www.zawya.com/en/press-release/companies-news/ohana-development-reaches-major-construction-milestone-at-elie-saab-waterfront-by-ohana-on-al-reem-island-2998424"
+  },
+  {
+   "id": 277,
+   "date": "2026-12-15",
+   "dateType": "reported",
+   "stage": "existing",
+   "developer": "Azizi",
+   "project": "Mohammed Bin Rashid Endowment District (MBRED)",
+   "emirate": "Dubai",
+   "community": "Dubai International Academic City",
+   "unitType": "Mixed",
+   "unitBasis": "stated",
+   "priceFrom": null,
+   "title": "Azizi breaks ground on Dubai endowment district",
+   "summary": "Construction has started on a roughly 2-million-sq-ft district mixing homes, commercial space, a cancer hospital and schools, with residential returns funding healthcare and education.",
+   "source": "MENAFN (Mid-East Info)",
+   "url": "https://menafn.com/1112121226/Azizi-Developments-Breaks-Ground-On-AED-47-Billion-Mohammed-Bin-Rashid-Endowment-District-In-Dubai"
+  }
+ ]
+}
