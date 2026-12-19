@@ -1,0 +1,47 @@
+{
+ "items": [
+  {
+   "id": 278,
+   "date": "2026-12-17",
+   "dateType": "reported",
+   "stage": "launch",
+   "developer": "ZaZEN",
+   "project": "Acacia Residences",
+   "emirate": "Dubai",
+   "community": "Dubai South",
+   "unitType": "Apartment",
+   "unitBasis": "inferred",
+   "priceFrom": null,
+   "title": "ZaZEN signs construction letter of intent for Acacia Residences in Dubai South",
+   "summary": "ZaZEN Properties has signed a letter of intent for the construction contract on Acacia Residences, with handover targeted for Q2 2028. Unit count, unit mix and pricing have not been disclosed.",
+   "source": "IndexBox",
+   "url": "https://www.indexbox.io/blog/zazen-properties-signs-construction-contract-loi-for-acacia-residences/"
+  },
+  {
+   "id": 279,
+   "date": "2026-12-10",
+   "dateType": "reported",
+   "stage": "launch",
+   "developer": "Imkan",
+   "project": "Marsa View Residences",
+   "emirate": "Abu Dhabi",
+   "community": "Makers District, Al Reem Island",
+   "unitType": "Apartment",
+   "unitBasis": "inferred",
+   "priceFrom": 1750000,
+   "title": "Imkan launches Marsa View Residences in Makers District, Al Reem Island",
+   "summary": "Imkan has launched Marsa View Residences, the first of three towers in Makers District, Al Reem Island, with one- to four-bedroom homes and handover targeted for Q1 2030. One-bedroom units are listed from AED 1.75m.",
+   "source": "GazeWire",
+   "url": "https://gazewire.com/economy/housing-and-infrastructure/imkan-adds-marsa-view-residences-to-abu-dhabi-s-makers-district",
+   "paymentPlan": {
+    "label": "40/60",
+    "booking": 10,
+    "pre": 40,
+    "handover": 60,
+    "post": 0,
+    "postMonths": null,
+    "source": "https://metropolitan.realestate/al-reem-island/marsa-view-residences-imkan-makers-district-al-reem-island/"
+   }
+  }
+ ]
+}
