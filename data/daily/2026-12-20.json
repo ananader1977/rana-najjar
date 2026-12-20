@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "id": 280,
+   "date": "2026-12-18",
+   "dateType": "reported",
+   "stage": "launch",
+   "developer": "Kasumigaseki",
+   "project": "seven x seven Residences",
+   "emirate": "Dubai",
+   "community": "Meydan Horizon",
+   "unitType": "Mixed",
+   "unitBasis": "inferred",
+   "priceFrom": 2100000,
+   "title": "Kasumigaseki makes UAE debut with seven x seven Residences at Meydan Horizon",
+   "summary": "Tokyo-listed Kasumigaseki's development arm launches its first UAE project, a first-row residential scheme overlooking the Ras Al Khor Wildlife Sanctuary, with prices from AED 2.1m. Unit mix, handover and payment plan are not yet published; full details are due in January 2027.",
+   "source": "MEGAPROJECT",
+   "url": "https://megaproject.com/news/developer/japanese-developer-kasumigaseki-marks-uae-debut-with-seven-x-seven-residences"
+  },
+  {
+   "id": 281,
+   "date": "2026-12-16",
+   "dateType": "reported",
+   "stage": "launch",
+   "developer": "Urban Capital",
+   "project": "Aram Tower",
+   "emirate": "Abu Dhabi",
+   "community": "Al Reem Island",
+   "unitType": "Apartment",
+   "unitBasis": "inferred",
+   "priceFrom": null,
+   "title": "Urban Capital launches Aram Tower on Al Reem Island, 16.4% built",
+   "summary": "A 26-storey mixed-use tower with 145 residential units (62 one-bedroom, 76 two-bedroom and 7 three-bedroom duplexes) plus offices and retail. Handover is set for 2028 and construction is already 16.4% complete.",
+   "source": "World Today Journal",
+   "url": "https://world-today-journal.com/urban-capital-launches-aram-tower-on-al-reem-island-with-16-4-built-two-awards-won/"
+  },
+  {
+   "id": 282,
+   "date": "2026-12-08",
+   "dateType": "reported",
+   "stage": "launch",
+   "developer": "Panchshil",
+   "project": "Oleander Residences by YOO",
+   "emirate": "Dubai",
+   "community": "Dubai Islands",
+   "unitType": "Apartment",
+   "unitBasis": "inferred",
+   "priceFrom": null,
+   "title": "Panchshil makes UAE debut with 74-unit Oleander Residences by YOO on Dubai Islands",
+   "summary": "Panchshil's first UAE branded residential project: 74 residences in 2, 2.5 and 3.5-bedroom layouts, designed by YOO Studio. Completion is expected in Q4 2028 and construction is underway.",
+   "source": "TradeArabia",
+   "url": "https://tradearabia.com/News/490984/Panchshil-makes-UAE-debut-with-74-unit-luxury-residences-on-Dubai-Islands"
+  }
+ ]
+}
