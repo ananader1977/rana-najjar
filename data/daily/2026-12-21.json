@@ -1,0 +1,21 @@
+{
+ "items": [
+  {
+   "date": "2026-12-18",
+   "dateType": "reported",
+   "developer": "BNW Developments",
+   "project": "BNW RAK portfolio (company update)",
+   "emirate": "Ras Al Khaimah",
+   "community": "Al Marjan Island",
+   "unitType": "Mixed",
+   "unitBasis": "inferred",
+   "priceFrom": null,
+   "title": "BNW says RAK delays are not substantial; first off-plan deliveries from October 2027",
+   "summary": "The developer says 11 of its 13 launched Ras Al Khaimah projects are under construction and they are 50–60% sold on average. It expects first off-plan handovers from October 2027, with any slippage of one to three months.",
+   "source": "Khaleej Times",
+   "url": "https://www.khaleejtimes.com/bnw-developments-refutes-reports-of-delays-in-rak-project-deliveries",
+   "id": 283,
+   "stage": "existing"
+  }
+ ]
+}
