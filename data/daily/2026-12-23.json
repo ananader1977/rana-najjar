@@ -1,0 +1,21 @@
+{
+ "items": [
+  {
+   "id": 285,
+   "date": "2026-12-22",
+   "dateType": "reported",
+   "developer": "Aldar",
+   "project": "The Grounds",
+   "emirate": "Dubai",
+   "community": "D54, opposite Nad Al Sheba",
+   "unitType": "Mixed",
+   "unitBasis": "inferred",
+   "priceFrom": null,
+   "title": "The Grounds sells AED5.5bn of homes at launch",
+   "summary": "1,575 homes worth AED5.5bn sold at launch, with AED3.25bn sold in a single day, out of almost 12,000 planned. Expatriate and overseas buyers made up 85% of sales.",
+   "source": "The National",
+   "url": "https://www.thenationalnews.com/business/property/2026/12/22/aldar-home-sales-dubai-project/",
+   "stage": "existing"
+  }
+ ]
+}
