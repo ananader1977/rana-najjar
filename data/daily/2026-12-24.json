@@ -1,0 +1,60 @@
+{
+ "items": [
+  {
+   "id": 286,
+   "date": "2026-12-22",
+   "dateType": "reported",
+   "stage": "launch",
+   "developer": "Wasl",
+   "project": "Cabin Crew Residences, Wadi Al Safa 4",
+   "emirate": "Dubai",
+   "community": "Wadi Al Safa 4 (between DXB and Al Maktoum airports)",
+   "unitType": "Apartment",
+   "unitBasis": "stated",
+   "priceFrom": null,
+   "title": "Wasl to build six towers housing 6,000 Emirates cabin crew",
+   "summary": "Six residential towers with about 2,500 two- and three-bedroom apartments are planned as staff housing for Emirates cabin crew. Not offered for sale; no timeline or prices published.",
+   "source": "The National",
+   "url": "https://www.thenationalnews.com/business/aviation/2026/12/22/emirates-signs-deal-for-new-dubai-project-to-house-6000-cabin-crew/"
+  },
+  {
+   "id": 287,
+   "date": "2026-04-02",
+   "dateType": "reported",
+   "stage": "existing",
+   "developer": "Al Junaidi Real Estate",
+   "project": "Altay Villas",
+   "emirate": "Sharjah",
+   "community": "Al Raqiba (behind Sharjah Grand Mosque, next to Al Nasma)",
+   "unitType": "Villa",
+   "unitBasis": "stated",
+   "priceFrom": 2850000,
+   "title": "Al Junaidi launches flexible payment plan for Altay Villas",
+   "summary": "The 62-villa project in Al Raqiba gets a new instalment plan, with corner villas from AED 2.85m and full completion scheduled for 2028. The published milestones add up to 95%, so no plan summary is recorded.",
+   "source": "Zawya",
+   "url": "https://www.zawya.com/en/press-release/companies-news/al-junaidi-real-estate-launches-flexible-payment-plan-for-altay-villas-in-sharjah-tyqa4466"
+  },
+  {
+   "id": 288,
+   "date": "2026-02-12",
+   "dateType": "reported",
+   "stage": "launch",
+   "developer": "Y A S Developers",
+   "project": "Casa Altia",
+   "emirate": "Dubai",
+   "community": "Al Furjan",
+   "unitType": "Apartment",
+   "unitBasis": "inferred",
+   "priceFrom": 1700000,
+   "title": "Y A S Developers launches boutique Casa Altia in Al Furjan",
+   "summary": "72 boutique residences (one- to three-bedroom) with handover slated for Q1 2028, from AED 1.7m. Payment plan not stated in the source.",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/business/property/y-a-s-developers-launches-boutique-residential-project-casa-altia-at-al-furjan-1.500439667",
+   "units": 72,
+   "sizeMinSqft": 1000,
+   "sizeMaxSqft": 1900,
+   "estSqft": 104000,
+   "specSource": "https://gulfnews.com/business/property/y-a-s-developers-launches-boutique-residential-project-casa-altia-at-al-furjan-1.500439667"
+  }
+ ]
+}
