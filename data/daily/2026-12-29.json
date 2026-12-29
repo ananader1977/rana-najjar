@@ -1,0 +1,38 @@
+{
+ "items": [
+  {
+   "id": 298,
+   "date": "2026-12-28",
+   "dateType": "reported",
+   "stage": "existing",
+   "developer": "Zoya Developments",
+   "project": "Izel",
+   "emirate": "Dubai",
+   "community": "Dubai Land Residence Complex (DLRC)",
+   "unitType": "Apartment",
+   "unitBasis": "stated",
+   "priceFrom": null,
+   "title": "Zoya breaks ground on AED 150M Izel in Dubai Land",
+   "summary": "Construction has started on a limited collection of fully furnished studio, one- and two-bedroom residences; handover is targeted for Q3 2028.",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/gn-reach/from-promise-to-progress-zoya-developments-breaks-ground-on-aed-150-million-izel-in-dubai-land-1.500798186"
+  },
+  {
+   "id": 299,
+   "date": "2026-12-22",
+   "dateType": "reported",
+   "stage": "existing",
+   "developer": "Aldar",
+   "project": "The Grounds",
+   "emirate": "Dubai",
+   "community": "Nad Al Sheba (D54 corridor)",
+   "unitType": "Mixed",
+   "unitBasis": "inferred",
+   "priceFrom": null,
+   "title": "The Grounds sells 1,575 homes worth Dh5.5bn at launch",
+   "summary": "Aldar's Dh30bn megaproject recorded Dh5.5bn in home sales, including Dh3.25bn in a single day; the neighbourhood will connect to the Blue Line Metro, scheduled for September 2029.",
+   "source": "The National",
+   "url": "https://www.thenationalnews.com/business/property/2026/12/22/aldar-home-sales-dubai-project/"
+  }
+ ]
+}
